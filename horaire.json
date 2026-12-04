@@ -1241,6 +1241,18 @@
    },
    {
     "date": "2026-12-09",
+    "start": "08:20",
+    "end": "10:20",
+    "course": "Remédiation",
+    "teacher": "CANON Marie",
+    "room": "Auditoire B",
+    "site": "WAN",
+    "kind": "remediation",
+    "note": "Remédiation de mathématiques",
+    "groupe": ""
+   },
+   {
+    "date": "2026-12-09",
     "start": "10:30",
     "end": "12:30",
     "course": "Anglais aéronautique B1.1",
@@ -1509,7 +1521,7 @@
   "2026-12-21": [],
   "2026-12-28": []
  },
- "updated": "2026-12-04T07:03+01:00",
+ "updated": "2026-12-05T00:20+01:00",
  "full": {
   "2026-10-19": {
    "commun": [
@@ -3072,6 +3084,17 @@
      "site": "WAN",
      "kind": "cours",
      "note": ""
+    },
+    {
+     "date": "2026-12-09",
+     "start": "08:20",
+     "end": "10:20",
+     "course": "Remédiation",
+     "teacher": "CANON Marie",
+     "room": "Auditoire B",
+     "site": "WAN",
+     "kind": "remediation",
+     "note": "Remédiation de mathématiques"
     },
     {
      "date": "2026-12-11",
