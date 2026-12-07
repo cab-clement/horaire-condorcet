@@ -1519,9 +1519,47 @@
    }
   ],
   "2026-12-21": [],
-  "2026-12-28": []
+  "2026-12-28": [],
+  "2027-01-04": [
+   {
+    "date": "2027-01-04",
+    "start": "08:20",
+    "end": "11:30",
+    "course": "Sciences des matériaux et applications B1.1",
+    "teacher": "DEHON Roland",
+    "room": "Auditoire B",
+    "site": "WAN",
+    "kind": "cours",
+    "note": "",
+    "groupe": ""
+   },
+   {
+    "date": "2027-01-06",
+    "start": "08:20",
+    "end": "10:20",
+    "course": "Anglais aéronautique B1.1",
+    "teacher": "PHILIPPE Marc",
+    "room": "Auditoire B",
+    "site": "WAN",
+    "kind": "cours",
+    "note": "",
+    "groupe": ""
+   },
+   {
+    "date": "2027-01-08",
+    "start": "10:30",
+    "end": "12:30",
+    "course": "Introduction aux matériaux composites",
+    "teacher": "KINARD Alain",
+    "room": "Auditoire B",
+    "site": "WAN",
+    "kind": "cours",
+    "note": "",
+    "groupe": ""
+   }
+  ]
  },
- "updated": "2026-12-06T23:52+01:00",
+ "updated": "2026-12-07T18:07+01:00",
  "full": {
   "2026-10-19": {
    "commun": [
@@ -3568,6 +3606,45 @@
   },
   "2026-12-28": {
    "commun": [],
+   "Groupe A": [],
+   "Groupe B": []
+  },
+  "2027-01-04": {
+   "commun": [
+    {
+     "date": "2027-01-04",
+     "start": "08:20",
+     "end": "11:30",
+     "course": "Sciences des matériaux et applications B1.1",
+     "teacher": "DEHON Roland",
+     "room": "Auditoire B",
+     "site": "WAN",
+     "kind": "cours",
+     "note": ""
+    },
+    {
+     "date": "2027-01-06",
+     "start": "08:20",
+     "end": "10:20",
+     "course": "Anglais aéronautique B1.1",
+     "teacher": "PHILIPPE Marc",
+     "room": "Auditoire B",
+     "site": "WAN",
+     "kind": "cours",
+     "note": ""
+    },
+    {
+     "date": "2027-01-08",
+     "start": "10:30",
+     "end": "12:30",
+     "course": "Introduction aux matériaux composites",
+     "teacher": "KINARD Alain",
+     "room": "Auditoire B",
+     "site": "WAN",
+     "kind": "cours",
+     "note": ""
+    }
+   ],
    "Groupe A": [],
    "Groupe B": []
   }
