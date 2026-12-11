@@ -1535,8 +1535,8 @@
    },
    {
     "date": "2027-01-06",
-    "start": "08:20",
-    "end": "10:20",
+    "start": "13:30",
+    "end": "15:30",
     "course": "Anglais aéronautique B1.1",
     "teacher": "PHILIPPE Marc",
     "room": "Auditoire B",
@@ -1559,7 +1559,7 @@
    }
   ]
  },
- "updated": "2026-12-09T20:04+01:00",
+ "updated": "2026-12-11T23:05+01:00",
  "full": {
   "2026-10-19": {
    "commun": [
@@ -3624,8 +3624,8 @@
     },
     {
      "date": "2027-01-06",
-     "start": "08:20",
-     "end": "10:20",
+     "start": "13:30",
+     "end": "15:30",
      "course": "Anglais aéronautique B1.1",
      "teacher": "PHILIPPE Marc",
      "room": "Auditoire B",
