@@ -1556,9 +1556,35 @@
     "note": "",
     "groupe": ""
    }
+  ],
+  "2027-01-11": [
+   {
+    "date": "2027-01-11",
+    "start": "10:30",
+    "end": "12:30",
+    "course": "Électricité B1.1",
+    "teacher": "NDUNGIDI KIAZAYILA Papy",
+    "room": "Auditoire B",
+    "site": "WAN",
+    "kind": "cours",
+    "note": "",
+    "groupe": ""
+   },
+   {
+    "date": "2027-01-15",
+    "start": "08:20",
+    "end": "12:30",
+    "course": "Examen",
+    "teacher": "COLANTONIO Lorenzo",
+    "room": "Auditoire B",
+    "site": "WAN",
+    "kind": "examen",
+    "note": "DRUGMAND Nicolas LENOIR Guillaume Evaluation intégrée : - Bases de systèmes logiques - Mathématiques appliquées B1.1",
+    "groupe": ""
+   }
   ]
  },
- "updated": "2026-12-13T21:02+01:00",
+ "updated": "2026-12-14T23:48+01:00",
  "full": {
   "2026-10-19": {
    "commun": [
@@ -3642,6 +3668,34 @@
      "site": "WAN",
      "kind": "cours",
      "note": ""
+    }
+   ],
+   "Groupe A": [],
+   "Groupe B": []
+  },
+  "2027-01-11": {
+   "commun": [
+    {
+     "date": "2027-01-11",
+     "start": "10:30",
+     "end": "12:30",
+     "course": "Électricité B1.1",
+     "teacher": "NDUNGIDI KIAZAYILA Papy",
+     "room": "Auditoire B",
+     "site": "WAN",
+     "kind": "cours",
+     "note": ""
+    },
+    {
+     "date": "2027-01-15",
+     "start": "08:20",
+     "end": "12:30",
+     "course": "Examen",
+     "teacher": "COLANTONIO Lorenzo",
+     "room": "Auditoire B",
+     "site": "WAN",
+     "kind": "examen",
+     "note": "DRUGMAND Nicolas LENOIR Guillaume Evaluation intégrée : - Bases de systèmes logiques - Mathématiques appliquées B1.1"
     }
    ],
    "Groupe A": [],
